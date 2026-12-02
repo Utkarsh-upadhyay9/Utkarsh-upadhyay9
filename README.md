@@ -7,6 +7,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Project | PR | What it fixes |
 |---|---|---|
 | Meta PyTorch tensordict | [#3794](https://github.com/pytorch/tensordict/pull/3794) | Writes to a zarr-backed tensordict silently cut values that did not fit; now they raise (issue #3742) |
+| Meta PyTorch torchvision | [#9779](https://github.com/pytorch/vision/pull/9779) | Rotated box IoU was wrong for small boxes, e.g. in normalized coordinates a box against itself gave 1/3 or 0 (issue #9775) |
 | Intel LLVM (SYCL runtime) | [#24001](https://github.com/intel/llvm/pull/24001) | Two Coverity copy-instead-of-move findings in the SYCL runtime |
 | Intel SVS for PostgreSQL | [#119](https://github.com/intel/SVS-Extension-for-PostgreSQL/pull/119) | Test coverage for the `shared_preload_libraries` hint (issue #116) |
 | Viam RDK | [#6871](https://github.com/viamrobotics/rdk/pull/6871) | Points inside rotated boxes were reported as outside, breaking `EncompassedBy` (issue #6769) |
