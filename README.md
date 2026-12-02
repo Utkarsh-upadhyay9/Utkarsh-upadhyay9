@@ -12,6 +12,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Viam RDK | [#6871](https://github.com/viamrobotics/rdk/pull/6871) | Points inside rotated boxes were reported as outside, breaking `EncompassedBy` (issue #6769) |
 | Viam RDK | [#6872](https://github.com/viamrobotics/rdk/pull/6872) | Rotated capsules did not survive a URDF round trip (issue #6768) |
 | Viam RDK | [#6873](https://github.com/viamrobotics/rdk/pull/6873) | Teleop drove arms that were not part of the pipeline (issue #6812) |
+| Netflix VMAF | [#1752](https://github.com/Netflix/vmaf/pull/1752), [#1753](https://github.com/Netflix/vmaf/pull/1753) | Out-of-bounds reads and writes in ADM and VIF on small frames (issue #1736); scores at normal sizes unchanged |
 | Netflix Metaflow | [#3463](https://github.com/Netflix/metaflow/pull/3463) | Flows in the filesystem root were packaged as `low.py` instead of `flow.py` (issue #944) |
 | Toyota Research Institute dgp | [#176](https://github.com/TRI-ML/dgp/pull/176), [#177](https://github.com/TRI-ML/dgp/pull/177) | Mask transforms crashed on NumPy 1.24–1.26; fixed broken CI (protobuf gencode, Python setup, OpenCV 5) |
 | Toyota Research Institute | [#47](https://github.com/TRI-ML/sequentialized_barnard_tests/pull/47) | Naive sequential Barnard's test baselines (issue #11) |
