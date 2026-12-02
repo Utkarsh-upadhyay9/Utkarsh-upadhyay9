@@ -6,10 +6,17 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 
 | Project | PR | What it fixes |
 |---|---|---|
+| Meta PyTorch tensordict | [#3794](https://github.com/pytorch/tensordict/pull/3794) | Writes to a zarr-backed tensordict silently cut values that did not fit; now they raise (issue #3742) |
+| Intel LLVM (SYCL runtime) | [#24001](https://github.com/intel/llvm/pull/24001) | Two Coverity copy-instead-of-move findings in the SYCL runtime |
+| Intel SVS for PostgreSQL | [#119](https://github.com/intel/SVS-Extension-for-PostgreSQL/pull/119) | Test coverage for the `shared_preload_libraries` hint (issue #116) |
+| Viam RDK | [#6871](https://github.com/viamrobotics/rdk/pull/6871) | Points inside rotated boxes were reported as outside, breaking `EncompassedBy` (issue #6769) |
+| Viam RDK | [#6872](https://github.com/viamrobotics/rdk/pull/6872) | Rotated capsules did not survive a URDF round trip (issue #6768) |
+| Viam RDK | [#6873](https://github.com/viamrobotics/rdk/pull/6873) | Teleop drove arms that were not part of the pipeline (issue #6812) |
 | Netflix Metaflow | [#3463](https://github.com/Netflix/metaflow/pull/3463) | Flows in the filesystem root were packaged as `low.py` instead of `flow.py` (issue #944) |
-| Benchling app examples | [#35](https://github.com/benchling/app-examples-python/pull/35) | 5PL dose-response example reported the inflection point as EC50; now reports the half-max concentration |
-| QuEra Bloqade | [#1138](https://github.com/QuEraComputing/bloqade-analog/pull/1138) | `task_ir.show()` crashed on every QuEra task (issue #1034) |
-| Toyota Research Institute dgp | [#176](https://github.com/TRI-ML/dgp/pull/176) | Mask transforms crashed on NumPy 1.24–1.26 (`np.bool`) |
+| Toyota Research Institute dgp | [#176](https://github.com/TRI-ML/dgp/pull/176), [#177](https://github.com/TRI-ML/dgp/pull/177) | Mask transforms crashed on NumPy 1.24–1.26; fixed broken CI (protobuf gencode, Python setup, OpenCV 5) |
+| Toyota Research Institute | [#47](https://github.com/TRI-ML/sequentialized_barnard_tests/pull/47) | Naive sequential Barnard's test baselines (issue #11) |
+| QuEra Bloqade | [#1138](https://github.com/QuEraComputing/bloqade-analog/pull/1138), [#921](https://github.com/QuEraComputing/bloqade-circuit/pull/921) | `task_ir.show()` crash (issue #1034); Cirq lowering ignored qubit maps and inverses (issue #873) |
+| Benchling app examples | [#35](https://github.com/benchling/app-examples-python/pull/35) | 5PL dose-response example reported the inflection point as EC50 |
 | SambaNova AI Starter Kit | [#856](https://github.com/sambanova/ai-starter-kit/pull/856) | Unreachable `except` branch and broken log calls |
 
 **Research**
