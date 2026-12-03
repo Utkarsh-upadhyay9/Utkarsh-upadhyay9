@@ -14,8 +14,8 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Meta PyTorch torchvision | [#9779](https://github.com/pytorch/vision/pull/9779) | Rotated box IoU was wrong for small boxes, e.g. in normalized coordinates a box against itself gave 1/3 or 0 (issue #9775) |
 | Intel LLVM (SYCL runtime) | [#24001](https://github.com/intel/llvm/pull/24001) | Two Coverity copy-instead-of-move findings in the SYCL runtime |
 | Intel SVS for PostgreSQL | [#119](https://github.com/intel/SVS-Extension-for-PostgreSQL/pull/119) | Test coverage for the `shared_preload_libraries` hint (issue #116) |
-| Viam RDK | [#6871](https://github.com/viamrobotics/rdk/pull/6871) | Points inside rotated boxes were reported as outside, breaking `EncompassedBy` (issue #6769) |
-| Viam RDK | [#6872](https://github.com/viamrobotics/rdk/pull/6872) | Rotated capsules did not survive a URDF round trip (issue #6768) |
+| Viam RDK | [#6871](https://github.com/viamrobotics/rdk/pull/6871) ✅ approved | Points inside rotated boxes were reported as outside, breaking `EncompassedBy` (issue #6769); approved by a Viam maintainer |
+| Viam RDK | [#6872](https://github.com/viamrobotics/rdk/pull/6872) | Rotated capsules did not survive a URDF round trip (issue #6768); in review with a Viam maintainer |
 | Viam RDK | [#6873](https://github.com/viamrobotics/rdk/pull/6873) | Teleop drove arms that were not part of the pipeline (issue #6812) |
 | Netflix VMAF | [#1752](https://github.com/Netflix/vmaf/pull/1752), [#1753](https://github.com/Netflix/vmaf/pull/1753) | Out-of-bounds reads and writes in ADM and VIF on small frames (issue #1736); scores at normal sizes unchanged |
 | Netflix Metaflow | [#3463](https://github.com/Netflix/metaflow/pull/3463) | Flows in the filesystem root were packaged as `low.py` instead of `flow.py` (issue #944) |
