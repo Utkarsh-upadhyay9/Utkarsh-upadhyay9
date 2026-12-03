@@ -7,6 +7,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Project | PR | What it fixes |
 |---|---|---|
 | NVIDIA Warp | [#2495](https://github.com/NVIDIA/warp/pull/2495) | Iterating over a multi-dimensional `wp.array` crashed after the last row (issue #2494, found and reported by me) |
+| Lightning AI torchmetrics | [#3704](https://github.com/Lightning-AI/torchmetrics/pull/3704) | `AdjustedMutualInfoScore` scored identical partitions as 0 (or crashed) in limit cases; now matches scikit-learn (issue #3495) |
 | Meta PyTorch tensordict | [#3794](https://github.com/pytorch/tensordict/pull/3794) | Writes to a zarr-backed tensordict silently cut values that did not fit; now they raise (issue #3742) |
 | Meta PyTorch torchvision | [#9779](https://github.com/pytorch/vision/pull/9779) | Rotated box IoU was wrong for small boxes, e.g. in normalized coordinates a box against itself gave 1/3 or 0 (issue #9775) |
 | Intel LLVM (SYCL runtime) | [#24001](https://github.com/intel/llvm/pull/24001) | Two Coverity copy-instead-of-move findings in the SYCL runtime |
