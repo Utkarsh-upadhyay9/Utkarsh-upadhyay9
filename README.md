@@ -8,6 +8,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 |---|---|---|
 | NVIDIA Warp | [#2495](https://github.com/NVIDIA/warp/pull/2495) | Iterating over a multi-dimensional `wp.array` crashed after the last row (issue #2494, found and reported by me) |
 | Lightning AI torchmetrics | [#3704](https://github.com/Lightning-AI/torchmetrics/pull/3704) | `AdjustedMutualInfoScore` scored identical partitions as 0 (or crashed) in limit cases; now matches scikit-learn (issue #3495) |
+| Lightning AI torchmetrics | [#3706](https://github.com/Lightning-AI/torchmetrics/pull/3706) | `SpearmanCorrCoef` returned 0 instead of NaN for constant inputs and never reached exactly 1; now matches SciPy (issue #3705, found and reported by me) |
 | deepset Haystack | [#14054](https://github.com/deepset-ai/haystack/pull/14054) | `DocumentSplitter` passage mode ignored CRLF blank lines, so Windows-style text never split; now splits like LF (issue #14053) |
 | Meta PyTorch tensordict | [#3794](https://github.com/pytorch/tensordict/pull/3794) | Writes to a zarr-backed tensordict silently cut values that did not fit; now they raise (issue #3742) |
 | Meta PyTorch torchvision | [#9779](https://github.com/pytorch/vision/pull/9779) | Rotated box IoU was wrong for small boxes, e.g. in normalized coordinates a box against itself gave 1/3 or 0 (issue #9775) |
