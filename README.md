@@ -6,7 +6,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 
 | Project | PR | What it fixes |
 |---|---|---|
-| NVIDIA Warp | [#2495](https://github.com/NVIDIA/warp/pull/2495) | Iterating over a multi-dimensional `wp.array` crashed after the last row (issue #2494, found and reported by me) |
+| NVIDIA Warp | [#2495](https://github.com/NVIDIA/warp/pull/2495) | Iterating over a multi-dimensional `wp.array` crashed after the last row; empty end-of-dimension views now report zero capacity (issue #2494, found and reported by me) |
 | Lightning AI torchmetrics | [#3704](https://github.com/Lightning-AI/torchmetrics/pull/3704) | `AdjustedMutualInfoScore` scored identical partitions as 0 (or crashed) in limit cases; now matches scikit-learn (issue #3495) |
 | Lightning AI torchmetrics | [#3706](https://github.com/Lightning-AI/torchmetrics/pull/3706) | `SpearmanCorrCoef` returned 0 instead of NaN for constant inputs and never reached exactly 1; now matches SciPy (issue #3705, found and reported by me) |
 | deepset Haystack | [#14054](https://github.com/deepset-ai/haystack/pull/14054) | `DocumentSplitter` passage mode ignored CRLF blank lines, so Windows-style text never split; now splits like LF (issue #14053) |
@@ -25,6 +25,16 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | QuEra Bloqade | [#1138](https://github.com/QuEraComputing/bloqade-analog/pull/1138), [#921](https://github.com/QuEraComputing/bloqade-circuit/pull/921) | `task_ir.show()` crash (issue #1034); Cirq lowering ignored qubit maps and inverses (issue #873) |
 | Benchling app examples | [#35](https://github.com/benchling/app-examples-python/pull/35) | 5PL dose-response example reported the inflection point as EC50 |
 | SambaNova AI Starter Kit | [#856](https://github.com/sambanova/ai-starter-kit/pull/856) | Unreachable `except` branch and broken log calls |
+
+**Code reviews and bug reports**
+
+| Project | Link | What happened |
+|---|---|---|
+| Meta PyTorch torchvision | [#9750 review](https://github.com/pytorch/vision/pull/9750) | Found that the CIoU fix still gave point boxes a ~5.9e5 gradient (inf in fp16); the author adopted my `_aspect_angle` fix in [3aa7a37](https://github.com/pytorch/vision/pull/9750/changes/3aa7a37359f33930564a2768b23aa9135c4c3796) |
+| Lightning AI torchmetrics | [#3544 review](https://github.com/Lightning-AI/torchmetrics/pull/3544) | Showed the negative-score fix still breaks shift invariance for constant scores |
+| deepset Haystack | [#14037](https://github.com/deepset-ai/haystack/pull/14037), [#14046](https://github.com/deepset-ai/haystack/pull/14046), [#14052](https://github.com/deepset-ai/haystack/pull/14052) reviews | Edge-case testing of `DocumentSplitter` and `MarkdownHeaderSplitter` changes, checked against CommonMark |
+| deepset Haystack | [#14055](https://github.com/deepset-ai/haystack/issues/14055) | Reported headings inside HTML blocks being treated as section breaks; picked up by another contributor |
+| Lightning AI torchmetrics | [#3705](https://github.com/Lightning-AI/torchmetrics/issues/3705) | Reported `SpearmanCorrCoef` returning 0 for constant inputs (fixed in #3706) |
 
 **Research**
 
