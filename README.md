@@ -30,7 +30,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 
 | Project | Link | What happened |
 |---|---|---|
-| Meta PyTorch torchvision | [#9750 review](https://github.com/pytorch/vision/pull/9750) | Found that the CIoU fix still gave point boxes a ~5.9e5 gradient (inf in fp16); the author adopted my `_aspect_angle` fix in [3aa7a37](https://github.com/pytorch/vision/pull/9750/changes/3aa7a37359f33930564a2768b23aa9135c4c3796) |
+| Meta PyTorch torchvision | [#9750 review](https://github.com/pytorch/vision/pull/9750) | Found that the CIoU fix still gave point boxes a ~5.9e5 gradient (inf in fp16); the author adopted my `_aspect_angle` fix in [3aa7a37](https://github.com/pytorch/vision/pull/9750/changes/3aa7a37359f33930564a2768b23aa9135c4c3796); I re-tested and approved it |
 | Lightning AI torchmetrics | [#3544 review](https://github.com/Lightning-AI/torchmetrics/pull/3544) | Showed the negative-score fix still breaks shift invariance for constant scores |
 | deepset Haystack | [#14037](https://github.com/deepset-ai/haystack/pull/14037), [#14046](https://github.com/deepset-ai/haystack/pull/14046), [#14052](https://github.com/deepset-ai/haystack/pull/14052) reviews | Edge-case testing of `DocumentSplitter` and `MarkdownHeaderSplitter` changes, checked against CommonMark |
 | deepset Haystack | [#14055](https://github.com/deepset-ai/haystack/issues/14055) | Reported headings inside HTML blocks being treated as section breaks; picked up by another contributor |
