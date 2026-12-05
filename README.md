@@ -6,6 +6,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 
 | Project | PR | What it fixes |
 |---|---|---|
+| Bloomberg Memray | [#1130](https://github.com/bloomberg/memray/pull/1130) | Sizes just below a unit boundary were printed as `1000.000MB` instead of `1.000GB` in `stats`, `summary`, `tree` and live mode (issue #1129, found and reported by me) |
 | NVIDIA Warp | [#2495](https://github.com/NVIDIA/warp/pull/2495) | Iterating over a multi-dimensional `wp.array` crashed after the last row; empty end-of-dimension views now report zero capacity (issue #2494, found and reported by me) |
 | Lightning AI torchmetrics | [#3704](https://github.com/Lightning-AI/torchmetrics/pull/3704) | `AdjustedMutualInfoScore` scored identical partitions as 0 (or crashed) in limit cases; now matches scikit-learn (issue #3495) |
 | Lightning AI torchmetrics | [#3706](https://github.com/Lightning-AI/torchmetrics/pull/3706) ✅ approved | `SpearmanCorrCoef` returned 0 instead of NaN for constant inputs and never reached exactly 1; now matches SciPy (issue #3705, found and reported by me); approved by a torchmetrics maintainer |
