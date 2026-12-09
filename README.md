@@ -6,6 +6,8 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 
 | Project | PR | What it fixes |
 |---|---|---|
+| Bloomberg pytest-memray | [#216](https://github.com/bloomberg/pytest-memray/pull/216) | The memory histogram in the test summary dropped the test with the largest allocation (issue #214, found and reported by me) |
+| Bloomberg pytest-memray | [#217](https://github.com/bloomberg/pytest-memray/pull/217) | Memory limits and reports printed `1024.0KiB` instead of `1.0MiB` just under a unit boundary (issue #215, found and reported by me) |
 | Bloomberg Memray | [#1130](https://github.com/bloomberg/memray/pull/1130) | Sizes just below a unit boundary were printed as `1000.000MB` instead of `1.000GB` in `stats`, `summary`, `tree` and live mode (issue #1129, found and reported by me) |
 | NVIDIA Warp | [#2495](https://github.com/NVIDIA/warp/pull/2495) | Iterating over a multi-dimensional `wp.array` crashed after the last row; empty end-of-dimension views now report zero capacity (issue #2494, found and reported by me) |
 | Lightning AI torchmetrics | [#3704](https://github.com/Lightning-AI/torchmetrics/pull/3704) | `AdjustedMutualInfoScore` scored identical partitions as 0 (or crashed) in limit cases; now matches scikit-learn (issue #3495) |
