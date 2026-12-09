@@ -11,7 +11,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Lightning AI torchmetrics | [#3704](https://github.com/Lightning-AI/torchmetrics/pull/3704) | `AdjustedMutualInfoScore` scored identical partitions as 0 (or crashed) in limit cases; now matches scikit-learn (issue #3495) |
 | Lightning AI torchmetrics | [#3706](https://github.com/Lightning-AI/torchmetrics/pull/3706) ✅ approved | `SpearmanCorrCoef` returned 0 instead of NaN for constant inputs and never reached exactly 1; now matches SciPy (issue #3705, found and reported by me); approved by a torchmetrics maintainer |
 | deepset Haystack | [#14054](https://github.com/deepset-ai/haystack/pull/14054) | `DocumentSplitter` passage mode ignored CRLF blank lines, so Windows-style text never split; now splits like LF (issue #14053) |
-| Meta PyTorch tensordict | [#3794](https://github.com/pytorch/tensordict/pull/3794) | Writes to a zarr-backed tensordict silently cut values that did not fit; now they raise (issue #3742) |
+| Meta PyTorch tensordict | [#3794](https://github.com/pytorch/tensordict/pull/3794) ✅ merged | Writes to a zarr-backed tensordict silently cut values that did not fit; now they raise (issue #3742) |
 | Meta PyTorch torchvision | [#9779](https://github.com/pytorch/vision/pull/9779) | Rotated box IoU was wrong for small boxes, e.g. in normalized coordinates a box against itself gave 1/3 or 0 (issue #9775) |
 | Intel LLVM (SYCL runtime) | [#24001](https://github.com/intel/llvm/pull/24001) ✅ merged | Two Coverity copy-instead-of-move findings in the SYCL runtime; approved and merged by Intel engineers |
 | Intel SVS for PostgreSQL | [#119](https://github.com/intel/SVS-Extension-for-PostgreSQL/pull/119) | Test coverage for the `shared_preload_libraries` hint (issue #116) |
@@ -33,7 +33,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 |---|---|---|
 | Meta PyTorch torchvision | [#9750 review](https://github.com/pytorch/vision/pull/9750) | Found that the CIoU fix still gave point boxes a ~5.9e5 gradient (inf in fp16); the author adopted my `_aspect_angle` fix in [3aa7a37](https://github.com/pytorch/vision/pull/9750/changes/3aa7a37359f33930564a2768b23aa9135c4c3796); I re-tested and approved it |
 | Lightning AI torchmetrics | [#3544 review](https://github.com/Lightning-AI/torchmetrics/pull/3544) | Showed the negative-score fix still breaks shift invariance for constant scores |
-| deepset Haystack | [#14037](https://github.com/deepset-ai/haystack/pull/14037), [#14046](https://github.com/deepset-ai/haystack/pull/14046), [#14052](https://github.com/deepset-ai/haystack/pull/14052) reviews | Edge-case testing of `DocumentSplitter` and `MarkdownHeaderSplitter` changes, checked against CommonMark |
+| deepset Haystack | [#14037](https://github.com/deepset-ai/haystack/pull/14037), [#14046](https://github.com/deepset-ai/haystack/pull/14046), [#14052](https://github.com/deepset-ai/haystack/pull/14052) reviews | Edge-case testing of `DocumentSplitter` and `MarkdownHeaderSplitter` changes, checked against CommonMark; #14052 merged |
 | deepset Haystack | [#14055](https://github.com/deepset-ai/haystack/issues/14055) | Reported headings inside HTML blocks being treated as section breaks; picked up by another contributor |
 | Lightning AI torchmetrics | [#3705](https://github.com/Lightning-AI/torchmetrics/issues/3705) | Reported `SpearmanCorrCoef` returning 0 for constant inputs (fixed in #3706) |
 
