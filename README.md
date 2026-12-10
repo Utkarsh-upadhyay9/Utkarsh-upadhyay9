@@ -23,6 +23,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Viam RDK | [#6871](https://github.com/viamrobotics/rdk/pull/6871) ✅ merged | Points inside rotated boxes were reported as outside, breaking `EncompassedBy` (issue #6769); approved and merged by a Viam engineer |
 | Viam RDK | [#6872](https://github.com/viamrobotics/rdk/pull/6872) | Rotated capsules did not survive a URDF round trip (issue #6768); in review with a Viam maintainer |
 | Viam RDK | [#6873](https://github.com/viamrobotics/rdk/pull/6873) | Teleop drove arms that were not part of the pipeline (issue #6812) |
+| Netflix VMAF | [#1762](https://github.com/Netflix/vmaf/pull/1762) | `ListStats.moving_average` crashed (`IndexError`) whenever a clip had no more frames than the window, e.g. single-frame comparisons; now handles short and empty inputs with output for longer inputs unchanged |
 | Netflix VMAF | [#1752](https://github.com/Netflix/vmaf/pull/1752), [#1753](https://github.com/Netflix/vmaf/pull/1753) | Out-of-bounds reads and writes in ADM and VIF on small frames (issue #1736); scores at normal sizes unchanged |
 | Netflix Metaflow | [#3463](https://github.com/Netflix/metaflow/pull/3463) | Flows in the filesystem root were packaged as `low.py` instead of `flow.py` (issue #944) |
 | Netflix Metaflow | [#3472](https://github.com/Netflix/metaflow/pull/3472) | A deploy-time value of the wrong type for `@trigger(event=...)` crashed with `TypeError` instead of a clear `ParameterFieldTypeMismatch` (issue #3471) |
