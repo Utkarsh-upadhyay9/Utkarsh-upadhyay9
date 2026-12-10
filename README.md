@@ -8,6 +8,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 |---|---|---|
 | Bloomberg pytest-memray | [#216](https://github.com/bloomberg/pytest-memray/pull/216) | The memory histogram in the test summary dropped the test with the largest allocation (issue #214, found and reported by me) |
 | Bloomberg pytest-memray | [#217](https://github.com/bloomberg/pytest-memray/pull/217) | Memory limits and reports printed `1024.0KiB` instead of `1.0MiB` just under a unit boundary (issue #215, found and reported by me) |
+| Databricks SDK for Python | [issue #1670](https://github.com/databricks/databricks-sdk-py/issues/1670) | Root-caused retry logic that sleeps after the final attempt, so a 90s timeout can block for 121s (Databricks takes fixes via issues only) |
 | Bloomberg Memray | [#1130](https://github.com/bloomberg/memray/pull/1130) | Sizes just below a unit boundary were printed as `1000.000MB` instead of `1.000GB` in `stats`, `summary`, `tree` and live mode (issue #1129, found and reported by me) |
 | NVIDIA Warp | [#2495](https://github.com/NVIDIA/warp/pull/2495) | Iterating over a multi-dimensional `wp.array` crashed after the last row; empty end-of-dimension views now report zero capacity (issue #2494, found and reported by me) |
 | Lightning AI torchmetrics | [#3704](https://github.com/Lightning-AI/torchmetrics/pull/3704) | `AdjustedMutualInfoScore` scored identical partitions as 0 (or crashed) in limit cases; now matches scikit-learn (issue #3495) |
@@ -17,6 +18,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Meta PyTorch torchvision | [#9779](https://github.com/pytorch/vision/pull/9779) | Rotated box IoU was wrong for small boxes, e.g. in normalized coordinates a box against itself gave 1/3 or 0 (issue #9775) |
 | Intel LLVM (SYCL runtime) | [#24001](https://github.com/intel/llvm/pull/24001) ✅ merged | Two Coverity copy-instead-of-move findings in the SYCL runtime; approved and merged by Intel engineers |
 | Intel SVS for PostgreSQL | [#119](https://github.com/intel/SVS-Extension-for-PostgreSQL/pull/119) | Test coverage for the `shared_preload_libraries` hint (issue #116) |
+| Viam Python SDK | [#1327](https://github.com/viamrobotics/viam-python-sdk/pull/1327) | Sensor modules returning tuples (e.g. `{"accel": (x, y, z)}`) crashed `GetReadings`; tuples and any Mapping now encode like lists and dicts |
 | Viam RDK | [#6871](https://github.com/viamrobotics/rdk/pull/6871) ✅ merged | Points inside rotated boxes were reported as outside, breaking `EncompassedBy` (issue #6769); approved and merged by a Viam engineer |
 | Viam RDK | [#6872](https://github.com/viamrobotics/rdk/pull/6872) | Rotated capsules did not survive a URDF round trip (issue #6768); in review with a Viam maintainer |
 | Viam RDK | [#6873](https://github.com/viamrobotics/rdk/pull/6873) | Teleop drove arms that were not part of the pipeline (issue #6812) |
