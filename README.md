@@ -19,6 +19,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Intel LLVM (SYCL runtime) | [#24001](https://github.com/intel/llvm/pull/24001) ✅ merged | Two Coverity copy-instead-of-move findings in the SYCL runtime; approved and merged by Intel engineers |
 | Intel SVS for PostgreSQL | [#119](https://github.com/intel/SVS-Extension-for-PostgreSQL/pull/119) | Test coverage for the `shared_preload_libraries` hint (issue #116) |
 | Datadog | [#1027](https://github.com/DataDog/datadogpy/pull/1027) | `parse_date` leaked debug `print()` output to stdout on every epoch-timestamp parse and on invalid input (datadogpy) |
+| Together AI Python SDK | [#490](https://github.com/togethercomputer/together-python/pull/490) | `convert_bytes` picked the unit before rounding, so sizes just under a boundary showed as `1024.0 KB` instead of `1.0 MB` in `together files list` |
 | Chroma | [#8069](https://github.com/chroma-core/chroma/pull/8069) | `SegmentLRUCache` kept every collection ever looked up in its LRU history and crashed evicting with the default `callback=None`; history now tracks only cached segments |
 | Viam Python SDK | [#1327](https://github.com/viamrobotics/viam-python-sdk/pull/1327) | Sensor modules returning tuples (e.g. `{"accel": (x, y, z)}`) crashed `GetReadings`; tuples and any Mapping now encode like lists and dicts |
 | Viam RDK | [#6871](https://github.com/viamrobotics/rdk/pull/6871) ✅ merged | Points inside rotated boxes were reported as outside, breaking `EncompassedBy` (issue #6769); approved and merged by a Viam engineer |
