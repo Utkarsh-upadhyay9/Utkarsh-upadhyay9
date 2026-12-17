@@ -2,6 +2,27 @@
 
 CS (AI) junior at Mississippi State University. I do ML research on wireless networks (3 IEEE papers) and currently run open-weight LLMs on a dual NVIDIA DGX Spark for biology work. Looking for Summer 2027 ML / SWE internships.
 
+**Links and demos**
+
+| Project | Live | Code |
+|---|---|---|
+| Rust Limit Order Book and Matching Engine (21.6M orders/sec, verified against Kraken's live book) | [rust-orderbook-live.fly.dev](https://rust-orderbook-live.fly.dev) | [rust-orderbook](https://github.com/Utkarsh-upadhyay9/rust-orderbook) |
+| Lip Reader: speech from silent video, runs in your browser | [Demo](https://utkarsh-upadhyay9.github.io/Lip-Reader-and-Sentiment-Analyzer/) | private for now |
+| CoachableFC: self-play RL football with an LLM coach | [Play it](https://utkarsh-upadhyay9.github.io/CoachableFC/) | [CoachableFC](https://github.com/Utkarsh-upadhyay9/CoachableFC) |
+| RAG Customer Support Chatbot | [Live app](https://utkarsh-95-rag-support-chatbot.hf.space/) | [Hugging Face Space](https://huggingface.co/spaces/utkarsh-95/rag-support-chatbot) |
+| Neural Market Microstructure Predictor | [Live page](https://utkarsh-upadhyay9.github.io/Neural-Market-Microstructure-Predictor/) | [Neural-Market-Microstructure-Predictor](https://github.com/Utkarsh-upadhyay9/Neural-Market-Microstructure-Predictor) |
+| Jamming detection xApp for O-RAN | | [Jamming_Detection_xapp](https://github.com/Utkarsh-upadhyay9/Jamming_Detection_xapp) |
+| Jamming detection dataset | | [Ensemble_ML_Jamming_detection_dataset](https://github.com/Utkarsh-upadhyay9/Ensemble_ML_Jamming_detection_dataset) |
+| Hybrid actor DRL for secrecy optimization (paper code) | | [jsac_llm](https://github.com/Utkarsh-upadhyay9/jsac_llm) |
+
+More repos: [Gengo](https://github.com/Utkarsh-upadhyay9/Gengo), [Coverage-Compass](https://github.com/Utkarsh-upadhyay9/Coverage-Compass), [Traffic_predictor](https://github.com/Utkarsh-upadhyay9/Traffic_predictor), [skewerchess](https://github.com/Utkarsh-upadhyay9/skewerchess), [HackUTA_MSU](https://github.com/Utkarsh-upadhyay9/HackUTA_MSU)
+
+**Papers** (full list on [Google Scholar](https://scholar.google.com/citations?user=TT1PkSgAAAAJ))
+
+- An Ensemble Machine Learning-Enabled xApp for Multi-Class Jamming Detection in O-RAN. IEEE VTC2026-Fall.
+- Secure and Privacy-Preserving ISAC in RIS-Aided IAB Networks with Delay Alignment Modulation. IEEE ICC 2026.
+- Hybrid Actor DRL for Secrecy Optimization in RIS-Aided IAB Networks with DAM. IEEE ICC 2026.
+
 **Open-source contributions**
 
 | Project | PR | What it fixes |
