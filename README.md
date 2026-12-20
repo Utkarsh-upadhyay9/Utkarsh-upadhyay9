@@ -7,7 +7,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Project | Live | Code |
 |---|---|---|
 | Rust Limit Order Book and Matching Engine (21.6M orders/sec, verified against Kraken's live book) | [rust-orderbook-live.fly.dev](https://rust-orderbook-live.fly.dev) | [rust-orderbook](https://github.com/Utkarsh-upadhyay9/rust-orderbook) |
-| Lip Reader: speech from silent video, runs in your browser | [Demo](https://utkarsh-upadhyay9.github.io/Lip-Reader-and-Sentiment-Analyzer/) | private for now |
+| Lip Reader: speech from silent video, runs in your browser | [Demo](https://utkarsh-upadhyay9.github.io/Lip-Reader-and-Sentiment-Analyzer/) | [Lip Reader ](https://github.com/Utkarsh-upadhyay9/Lip-Reader-and-Sentiment-Analyzer.git) |
 | CoachableFC: self-play RL football with an LLM coach | [Play it](https://utkarsh-upadhyay9.github.io/CoachableFC/) | [CoachableFC](https://github.com/Utkarsh-upadhyay9/CoachableFC) |
 | RAG Customer Support Chatbot | [Live app](https://utkarsh-95-rag-support-chatbot.hf.space/) | [Hugging Face Space](https://huggingface.co/spaces/utkarsh-95/rag-support-chatbot) |
 | Neural Market Microstructure Predictor | [Live page](https://utkarsh-upadhyay9.github.io/Neural-Market-Microstructure-Predictor/) | [Neural-Market-Microstructure-Predictor](https://github.com/Utkarsh-upadhyay9/Neural-Market-Microstructure-Predictor) |
