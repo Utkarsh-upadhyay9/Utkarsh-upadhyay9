@@ -7,6 +7,7 @@ CS (AI) junior at Mississippi State University. I do ML research on wireless net
 | Project | Live | Code |
 |---|---|---|
 | Rust Limit Order Book and Matching Engine (21.6M orders/sec, verified against Kraken's live book) | [rust-orderbook-live.fly.dev](https://rust-orderbook-live.fly.dev) | [rust-orderbook](https://github.com/Utkarsh-upadhyay9/rust-orderbook) |
+| Peekproof: A/B testing library checked against simulations (checking results 100 times gives 36.7% false positives with a standard test, 1.3% with its always-valid test) | [Demo](https://utkarsh-upadhyay9.github.io/peekproof/) | [peekproof](https://github.com/Utkarsh-upadhyay9/peekproof) |
 | Lip Reader: speech from silent video, runs in your browser | [Demo](https://utkarsh-upadhyay9.github.io/Lip-Reader-and-Sentiment-Analyzer/) | [Lip-Reader-and-Sentiment-Analyzer](https://github.com/Utkarsh-upadhyay9/Lip-Reader-and-Sentiment-Analyzer.git) |
 | CoachableFC: self-play RL football with an LLM coach | [Play it](https://utkarsh-upadhyay9.github.io/CoachableFC/) | [CoachableFC](https://github.com/Utkarsh-upadhyay9/CoachableFC) |
 | SQLforge: plain-English questions to checked SQL (87.3% on a 300-question Spider sample with a free 7B model) | [Demo](https://sqlforge-2dhw.onrender.com) | [sqlforge](https://github.com/Utkarsh-upadhyay9/sqlforge) |
